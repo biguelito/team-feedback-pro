@@ -1,0 +1,1 @@
+dotnet watch run --project .\API\Feedback.API\
